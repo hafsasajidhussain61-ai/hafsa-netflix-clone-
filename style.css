@@ -1,0 +1,213 @@
+/* Reset Basic Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Gray Divider Line */
+.separation {
+    height: 8px;
+    background-color: #232323;
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), 
+                url('https://assets.nflxext.com/ffe/siteui/vlv3/59468082-1022-4940-8da7-1721b03362c3/3f0f7f32-be4c-4749-a279-d652d88a101e/PK-en-20231127-popsignuptwoweeks-perspective_alpha_website_large.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 20px 8%;
+    position: relative;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-signin {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 7px 17px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Hero Main Content */
+.hero-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 140px auto 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+}
+
+.hero-content h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+/* Email Box & Button */
+.email-signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.email-signup input {
+    padding: 16px 20px;
+    width: 380px;
+    border-radius: 4px;
+    border: 1px solid #555;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    font-size: 1rem;
+}
+
+.btn-get-started {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* --- Features Section --- */
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 12%;
+}
+
+.feature-reverse {
+    flex-direction: row-reverse;
+}
+
+.feature-text {
+    width: 50%;
+}
+
+.feature-text h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.feature-text p {
+    font-size: 1.5rem;
+}
+
+.feature-img {
+    width: 45%;
+}
+
+.feature-img img {
+    width: 100%;
+}
+
+/* --- Footer --- */
+footer {
+    padding: 50px 12%;
+    color: #b3b3b3;
+}
+
+footer p {
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.footer-links a {
+    color: #b3b3b3;
+    font-size: 0.85rem;
+    text-decoration: underline;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .email-signup {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .email-signup input {
+        width: 100%;
+    }
+
+    .btn-get-started {
+        width: 100%;
+        padding: 10px;
+        font-size: 1.1rem;
+    }
+
+    .feature, .feature-reverse {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .feature-text, .feature-img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .feature-text h2 {
+        font-size: 2rem;
+    }
+
+    .feature-text p {
+        font-size: 1.1rem;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
